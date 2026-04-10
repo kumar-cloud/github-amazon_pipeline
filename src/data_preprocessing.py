@@ -1,7 +1,7 @@
 import pandas as pd
 
 def load_data(path):
-    return pd.read_csv("data\\amazon.csv")
+    return pd.read_csv("data/amazon.csv")
 
 def preprocess(df):
     df=df[["discounted_price","actual_price","rating"]].copy()
